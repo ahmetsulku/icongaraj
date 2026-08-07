@@ -1,0 +1,834 @@
+{
+    "settings": {
+        "site_name": "ICON Garaj",
+        "site_tagline": "Premium Otomotiv Servisi",
+        "meta_title": "ICON Garaj — Premium Otomotiv Servisi",
+        "meta_description": "Mercedes-Benz, BMW, Porsche, Jaguar, Mini Cooper ve Land Rover için uzman bağımsız servis. OEM kalitesinde parça, garantili işçilik.",
+        "phone": "0533 778 12 57",
+        "phone_link": "+905337781257",
+        "email": "icongaraj34@gmail.com",
+        "address": "Akşemsettin Mah. 201. Sk. No:86 Esenyurt/İstanbul",
+        "working_hours": "Pzt–Cmt: 08:30 – 19:00",
+        "instagram": "https://www.instagram.com/icon_garaj/",
+        "facebook": "",
+        "whatsapp": "https://wa.me/905337781257",
+        "footer_text": "Mercedes, BMW, Porsche, Jaguar, Mini Cooper ve Land Rover markalarına uzman servis. 12 yıllık deneyim, garantili işçilik.",
+        "established": "EST. 2012",
+        "stats": [
+            {
+                "num": "12",
+                "sup": "+",
+                "label": "Yıllık Deneyim"
+            },
+            {
+                "num": "6",
+                "sup": "",
+                "label": "Premium Marka"
+            },
+            {
+                "num": "4.8K",
+                "sup": "+",
+                "label": "Tamamlanan İş"
+            },
+            {
+                "num": "%98",
+                "sup": "",
+                "label": "Memnuniyet"
+            }
+        ],
+        "about": {
+            "image": "https://images.unsplash.com/photo-1574027542338-98e75acfd385?w=900&q=80&auto=format&fit=crop",
+            "paragraph1": "12 yılı aşkın deneyimimizle İstanbul'un önde gelen premium otomotiv servislerinden biri olarak faaliyet gösteriyoruz. Her marka için özel eğitimli teknisyenlerimiz ve orijinal ekipmanlarımızla aracınıza gerçek değerini veriyoruz.",
+            "paragraph2": "Yetkili servis kalitesini bağımsız servis avantajıyla sunuyoruz — şeffaf fiyatlandırma, garantili işçilik ve hızlı teslimat.",
+            "features": [
+                "Marka eğitimli sertifikalı teknisyenler",
+                "Orijinal ve OEM kalitesinde parça kullanımı",
+                "12 ay / 20.000 km işçilik garantisi",
+                "Dijital araç takip ve raporlama sistemi",
+                "İkame araç imkânı (talep üzerine)"
+            ]
+        },
+        "logo": "assets/img/uploads/logo-1785627296.svg",
+        "whatsapp_number": "905337781257",
+        "work_start": "08:30",
+        "work_end": "19:00",
+        "map_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3010.395854946537!2d28.696272500000003!3d41.016594700000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4c43bf5e57b09905%3A0x3a26258fa77c7afd!2s%C4%B0CON%20GARAJ!5e0!3m2!1str!2str!4v1785126931081!5m2!1str!2str",
+        "about_page": {
+            "meta_title": "Hakkımızda — ICON Garaj Premium Otomotiv Servisi",
+            "meta_description": "Esenyurt İstanbul'da Mercedes-Benz, BMW, Porsche, Jaguar, Mini Cooper ve Land Rover için uzman bağımsız servis. 12 yıllık deneyim, OEM kalitesinde parça, garantili işçilik.",
+            "hero_title": "GÜVEN VE<br><span class=\"outline\">UZMANLIK</span><br>ÜZERİNE KURULU",
+            "hero_image": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=1800&q=80&auto=format&fit=crop",
+            "story_title": "HİKÂYEMİZ",
+            "story": [
+                "ICON Garaj, premium segment araç sahiplerinin yetkili servis ile bağımsız servis arasında yaşadığı klasik ikilemi ortadan kaldırmak için kuruldu: bir tarafta yüksek maliyet ve uzun bekleme süreleri, diğer tarafta belirsiz kalite. Biz üçüncü bir yol açtık — yetkili servis standardında teşhis ve işçiliği, şeffaf fiyat ve doğrudan iletişimle sunuyoruz.",
+                "Esenyurt'taki atölyemizde yalnızca altı markaya odaklanıyoruz: Mercedes-Benz, BMW, Porsche, Jaguar, Mini Cooper ve Land Rover. Bu bilinçli bir sınırlama. Her markanın kendi diagnostik yazılımı, kendi tork şeması, kendi kronik arıza haritası var. Elli farklı markaya yüzeysel hizmet vermek yerine altı markayı derinlemesine bilmeyi tercih ettik.",
+                "Bugün motor revizyonundan ZF şanzıman onarımına, turbo balansından 3D lazer ön düzen ayarına kadar tüm ağır işlemleri kendi bünyemizde, kendi ekipmanımızla yapıyoruz. Aracınız hiçbir aşamada dışarıya çıkmıyor; süreci baştan sona biz yönetiyoruz."
+            ],
+            "values": [
+                {
+                    "title": "ŞEFFAFLIK",
+                    "text": "Sökümden önce fotoğraflı tespit raporu, işlem öncesi kalem kalem onay. Onaylamadığınız hiçbir işlem yapılmaz, faturada sürpriz kalem çıkmaz."
+                },
+                {
+                    "title": "UZMANLIK",
+                    "text": "Marka özel diagnostik sistemleri ve üretici teknik dokümantasyonu ile çalışan, sürekli eğitim alan sertifikalı teknisyen kadrosu."
+                },
+                {
+                    "title": "OEM KALİTESİ",
+                    "text": "Orijinal ya da üreticinin onayladığı OEM standardında parça. Kullanılan her parçanın markası ve parça numarası faturanızda yer alır."
+                },
+                {
+                    "title": "GARANTİ",
+                    "text": "Tüm işçiliklerimiz 12 ay / 20.000 km garantilidir. Garanti kapsamındaki bir sorunda aracınız önceliklendirilir."
+                }
+            ],
+            "process_title": "NASIL ÇALIŞIYORUZ",
+            "process": [
+                {
+                    "no": "01",
+                    "title": "Ön Görüşme & Randevu",
+                    "text": "WhatsApp veya telefonla şikâyetinizi iletin, aracınıza uygun zaman diliminde randevu oluşturalım. Ücretsiz ön muayene için gelebilirsiniz."
+                },
+                {
+                    "no": "02",
+                    "title": "Diagnostik & Tespit",
+                    "text": "Marka özel cihazlarla tam elektronik tarama, mekanik kontrol ve gerekirse yol testi. Bulgular fotoğraflı rapor halinde size iletilir."
+                },
+                {
+                    "no": "03",
+                    "title": "Fiyat Onayı",
+                    "text": "Yapılacak işlemler, kullanılacak parçalar ve toplam tutar netleştirilir. Onayınız olmadan işleme başlanmaz."
+                },
+                {
+                    "no": "04",
+                    "title": "İşlem & Kalite Kontrol",
+                    "text": "Üretici tork ve prosedürlerine uygun uygulama, ardından ikinci teknisyen tarafından kalite kontrol ve yol testi."
+                },
+                {
+                    "no": "05",
+                    "title": "Teslim & Takip",
+                    "text": "Yapılan işlemlerin dijital raporu ve garanti belgesiyle teslim. Bir sonraki bakım periyodunda hatırlatma yapılır."
+                }
+            ],
+            "equipment_title": "ATÖLYE & EKİPMAN",
+            "equipment": [
+                "Marka özel diagnostik sistemleri (BMW / Mercedes / Porsche / JLR uyumlu)",
+                "3D lazer ön düzen (rot balans) ölçüm ünitesi",
+                "VSR turbo balans cihazı",
+                "Makineli (dinamik) şanzıman ATF değişim ünitesi",
+                "Motor revizyon atölyesi: honlama, krank taşlama, supap tezgâhı",
+                "Enjektör test ve ultrasonik temizlik ünitesi",
+                "Klima gaz şarj ve kaçak tespit sistemi",
+                "Duman (smoke) testi ve basınç kaçak tespit cihazları"
+            ]
+        },
+        "contact_page": {
+            "meta_title": "İletişim — ICON Garaj Esenyurt İstanbul",
+            "meta_description": "ICON Garaj: Akşemsettin Mah. 201. Sk. No:86 Esenyurt/İstanbul. Telefon 0533 778 12 57. Pzt–Cmt 08:30–19:00.",
+            "hero_title": "BİZE<br><span class=\"outline\">ULAŞIN</span>",
+            "intro": "Aracınızla ilgili her türlü soru, fiyat bilgisi ve randevu talebiniz için bize ulaşabilirsiniz. En hızlı dönüş WhatsApp üzerinden sağlanmaktadır."
+        },
+        "prices_page": {
+            "meta_title": "Fiyat Listesi — ICON Garaj Bakım Fiyatları",
+            "meta_description": "Mercedes-Benz, BMW, Porsche, Jaguar, Mini Cooper ve Land Rover için güncel periyodik bakım, şanzıman ve revizyon fiyatları. OEM kalitesinde parça ve işçilik dahil.",
+            "hero_title": "ŞEFFAF<br><span class=\"outline\">FİYATLAR</span>",
+            "intro": "Aşağıdaki fiyatlar OEM kalitesinde parça ve standart işçilik dahil, KDV'li tutarlardır. Aracınızın modeli, yılı ve mevcut durumu fiyatı etkileyebileceği için kesin teklifi ücretsiz ön muayene sonrasında veriyoruz.",
+            "faq": [
+                {
+                    "q": "Fiyatlara neler dahil?",
+                    "a": "Belirtilen tutarlar hem parça hem işçilik bedelini kapsar ve KDV dahildir. Kullanılan tüm parçaların markası ve parça numarası faturanızda kalem kalem yer alır."
+                },
+                {
+                    "q": "Neden aralık olarak veriliyor?",
+                    "a": "Aynı seride motor hacmi, donanım paketi ve model yılı parça fiyatını doğrudan etkiler. Örneğin 6 silindirli bir motorun buji seti 4 silindirlinin neredeyse iki katıdır. Şasi numaranızı ilettiğinizde net tutarı dakikalar içinde paylaşıyoruz."
+                },
+                {
+                    "q": "Orijinal parça kullanılıyor mu?",
+                    "a": "Talebinize göre orijinal (OE) ya da üreticinin onayladığı OEM üretici parçası kullanıyoruz. OEM parçalar çoğu zaman aynı bantta üretilir, yalnızca marka logosu farklıdır ve maliyet avantajı sağlar."
+                },
+                {
+                    "q": "İşçilik garantisi var mı?",
+                    "a": "Evet. Tüm işçiliklerimiz 12 ay / 20.000 km garanti kapsamındadır. Motor ve şanzıman revizyonlarında garanti şartları teslimde yazılı olarak verilir."
+                },
+                {
+                    "q": "Ödeme seçenekleri neler?",
+                    "a": "Nakit, havale/EFT ve kredi kartı ile ödeme yapabilirsiniz. Kapsamlı revizyon işlemlerinde kredi kartına taksit imkânı mevcuttur."
+                }
+            ]
+        }
+    },
+    "brands": [
+        {
+            "slug": "mercedes",
+            "name": "Mercedes-Benz",
+            "logo": "assets/img/uploads/MercedesLogo.svg",
+            "tagline": "A Sınıfından S Sınıfına, OM ve M serisi motorlarda tam kapsamlı servis",
+            "hero_image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1800&q=80&auto=format&fit=crop",
+            "intro": "Mercedes-Benz araçlar, elektronik mimarisi ve konfor sistemlerinin karmaşıklığı nedeniyle doğru teşhis ekipmanı olmadan sağlıklı servis edilemez. ICON Garaj'da XENTRY uyumlu diagnostik altyapımızla motor, şanzıman, Airmatic süspansiyon ve konfor modüllerine tam erişim sağlıyor; Servis A / Servis B şemalarına birebir uygun bakım uyguluyoruz.",
+            "expertise_title": "MERCEDES-BENZ TEKNİK UZMANLIĞIMIZ",
+            "expertise": [
+                "M270 / M274 turbo benzinli motorlarda zincir ve gergi seti yenileme",
+                "OM651 / OM654 dizel motorlarda enjektör, EGR ve turbo revizyonu",
+                "M272 / M273 motorlarda denge mili dişli seti (balance shaft) uygulaması",
+                "7G-Tronic ve 9G-Tronic şanzımanlarda dinamik ATF değişimi ve valf gövdesi revizyonu",
+                "AIRMATIC hava süspansiyon körük, kompresör ve valf bloğu onarımı",
+                "Servis A / Servis B dijital bakım kaydı ve ASSYST sıfırlama"
+            ],
+            "models": [
+                "A / B Serisi",
+                "CLA · CLS",
+                "C Serisi",
+                "E Serisi",
+                "S Serisi",
+                "GLA · GLB",
+                "GLC · GLE",
+                "GLS · G Serisi",
+                "Vito · Sprinter",
+                "AMG Modelleri"
+            ]
+        },
+        {
+            "slug": "bmw",
+            "name": "BMW",
+            "logo": "assets/img/uploads/BMWLogo.svg",
+            "tagline": "N ve B serisi motorlarda, ZF 8HP şanzımanlarda uzman servis",
+            "hero_image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1800&q=80&auto=format&fit=crop",
+            "intro": "BMW motorlarının bilinen kronik noktalarını — N47 zincir sorunu, N20 gergi ünitesi, Valvetronic ve VANOS arızaları — yıllardır aynı atölyede çözüyoruz. ISTA uyumlu diagnostik sistemimizle canlı veri okuyup, tahmine değil ölçüme dayalı teşhis koyuyoruz. CBS bakım kayıtları araç hafızasına doğru şekilde işleniyor.",
+            "expertise_title": "BMW TEKNİK UZMANLIĞIMIZ",
+            "expertise": [
+                "N47 / N57 dizel motorlarda arka kapak sökümlü zincir seti değişimi",
+                "N20 / B48 motorlarda zincir gergi ünitesi ve Valvetronic revizyonu",
+                "VANOS ünitesi arıza teşhisi, keçe ve solenoid yenileme",
+                "ZF 6HP / 8HP şanzımanlarda mekatronik ve valf gövdesi onarımı",
+                "Emme manifoldu ve supap karbon temizliği (walnut blasting)",
+                "CBS bakım kaydı güncelleme ve tam elektronik modül taraması"
+            ],
+            "models": [
+                "1 · 2 Serisi",
+                "3 · 4 Serisi",
+                "5 · 6 Serisi",
+                "7 · 8 Serisi",
+                "X1 · X2",
+                "X3 · X4",
+                "X5 · X6 · X7",
+                "Z Serisi",
+                "M Modelleri"
+            ]
+        },
+        {
+            "slug": "porsche",
+            "name": "Porsche",
+            "logo": "assets/img/uploads/PorscheLogo.svg",
+            "tagline": "Macan, Cayenne, Panamera ve 911 için hassas servis disiplini",
+            "hero_image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1800&q=80&auto=format&fit=crop",
+            "intro": "Porsche servisi tolerans kabul etmez. PDK şanzıman adaptasyonundan PASM süspansiyon kalibrasyonuna kadar her işlem üreticinin tanımladığı prosedüre ve tork değerlerine birebir uyularak yapılmalıdır. Atölyemizde Porsche modellerine özel kaldırma noktaları, tork ekipmanı ve PIWIS uyumlu diagnostik altyapı kullanıyoruz.",
+            "expertise_title": "PORSCHE TEKNİK UZMANLIĞIMIZ",
+            "expertise": [
+                "PDK çift kavramalı şanzımanda yağ değişimi ve adaptasyon",
+                "Cayenne / Panamera hava süspansiyon körük ve kompresör onarımı",
+                "3.0 / 4.0 turbo motorlarda zincir, su pompası ve termostat yenileme",
+                "PASM adaptif amortisör arıza teşhisi ve kalibrasyon",
+                "Fren sistemi revizyonu, yüksek performans balata ve disk uygulaması",
+                "Turbo geometri temizliği ve VSR balans ile revizyon"
+            ],
+            "models": [
+                "911 (991 · 992)",
+                "718 Boxster · Cayman",
+                "Macan",
+                "Cayenne",
+                "Panamera",
+                "Taycan (mekanik servis)"
+            ]
+        },
+        {
+            "slug": "jaguar",
+            "name": "Jaguar",
+            "logo": "assets/img/uploads/JaguarLogo.svg",
+            "tagline": "Ingenium ve AJ serisi motorlarda İstanbul'un uzman bağımsız servisi",
+            "hero_image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1800&q=80&auto=format&fit=crop",
+            "intro": "Jaguar modellerinde en sık karşılaştığımız iki konu var: Ingenium dizel motorlardaki zincir/gergi aşınması ve elektronik modül iletişim hataları. Her ikisi de doğru teşhis edilmediğinde gereksiz parça değişimine yol açar. JLR uyumlu diagnostik sistemimizle modül bazlı tarama yapıp sorunun gerçek kaynağını netleştiriyoruz.",
+            "expertise_title": "JAGUAR TEKNİK UZMANLIĞIMIZ",
+            "expertise": [
+                "AJ200D Ingenium dizel motorlarda zincir seti ve gergi yenileme",
+                "3.0 V6 süperşarj motorlarda kayış, kasnak ve intercooler servisi",
+                "ZF 8HP şanzımanda dinamik ATF değişimi ve mekatronik onarımı",
+                "DPF kurum filtresi temizliği ve rejenerasyon sorunları teşhisi",
+                "Modül bazlı elektronik tarama ve iletişim (CAN) hattı arıza tespiti",
+                "Ön takım burç, salıncak ve rotil yenileme + 3D lazer ayar"
+            ],
+            "models": [
+                "XE",
+                "XF",
+                "XJ",
+                "F-Pace",
+                "E-Pace",
+                "F-Type"
+            ]
+        },
+        {
+            "slug": "mini",
+            "name": "Mini Cooper",
+            "logo": "assets/img/uploads/MiniCooperLogo.svg",
+            "tagline": "Cooper, Cooper S, JCW ve Countryman için butik servis yaklaşımı",
+            "hero_image": "https://images.unsplash.com/photo-1568844293986-8d0400bd4745?w=1800&q=80&auto=format&fit=crop",
+            "intro": "Mini modelleri BMW mühendisliği taşır; dolayısıyla N14 / N18 motorlardaki zincir gerginliği, karbon birikmesi ve termostat/su pompası arızaları gibi bilinen konularda BMW deneyimimizi doğrudan uyguluyoruz. Kompakt gövde nedeniyle daha zahmetli olan bu işlemleri, doğru söküm sırasıyla ek hasara yol açmadan tamamlıyoruz.",
+            "expertise_title": "MINI COOPER TEKNİK UZMANLIĞIMIZ",
+            "expertise": [
+                "N14 / N18 motorlarda zincir, gergi ve triger seti yenileme",
+                "Cooper S ve JCW modellerinde turbo revizyonu ve boost kaçak testi",
+                "Supap karbon temizliği (walnut blasting)",
+                "Termostat, su pompası ve soğutma sistemi komple yenileme",
+                "Otomatik şanzıman yağ değişimi ve adaptasyon",
+                "Debriyaj seti ve volan değişimi (manuel modeller)"
+            ],
+            "models": [
+                "One · Cooper",
+                "Cooper S",
+                "John Cooper Works",
+                "Clubman",
+                "Countryman",
+                "Cabrio"
+            ]
+        },
+        {
+            "slug": "land-rover",
+            "name": "Land Rover",
+            "logo": "assets/img/uploads/LandRoverLogo.svg",
+            "tagline": "Range Rover, Discovery ve Evoque'ta hava süspansiyon ve motor uzmanlığı",
+            "hero_image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=1800&q=80&auto=format&fit=crop",
+            "intro": "Land Rover ve Range Rover modellerinin en kritik iki sistemi hava süspansiyon (EAS) ve Ingenium motor ailesidir. Süspansiyon arızalarında çoğu serviste komple ünite değişimi önerilirken, biz önce körük, valf bloğu ve kompresör bazında teşhis yapıyoruz — bu çoğu zaman maliyeti önemli ölçüde düşürüyor.",
+            "expertise_title": "LAND ROVER TEKNİK UZMANLIĞIMIZ",
+            "expertise": [
+                "EAS hava süspansiyon körük, kompresör ve valf bloğu onarımı + yükseklik kalibrasyonu",
+                "Ingenium dizel motorlarda zincir seti ve enjektör revizyonu",
+                "TDV6 / SDV6 motorlarda zincir, krank ve turbo servisi",
+                "ZF 8HP şanzıman ve transfer kutusu (Haldex) bakımı",
+                "Terrain Response ve arazi sistemleri elektronik arıza teşhisi",
+                "DPF, EGR ve emisyon sistemi temizlik/onarımı"
+            ],
+            "models": [
+                "Range Rover",
+                "Range Rover Sport",
+                "Range Rover Velar",
+                "Evoque",
+                "Discovery",
+                "Discovery Sport",
+                "Defender"
+            ]
+        }
+    ],
+    "services": [
+        {
+            "slug": "periyodik-bakim",
+            "no": "01",
+            "category": "Bakım",
+            "name": "Periyodik Bakım",
+            "short_desc": "Yağ & filtre seti, ateşleme sistemi, fren ve tüm sıvı kontrolleri. Her 15.000 km'de aracınızı güvende tutun.",
+            "image": "https://www.arabam.com/blog/wp-content/uploads/2021/10/bursa-oto-tamir-bakim-1.jpg",
+            "hero_title": "PERİYODİK<br>BAKIM<br><span class=\"outline\">UZMANLIĞI</span>",
+            "intro": "Premium aracınızın performansını ve ikinci el değerini korumanın en etkili yolu, üretici periyotlarına sadık kalınarak yapılan düzenli bakımdır. ICON Garaj'da her periyodik bakım, marka özelinde fabrika bakım şemalarına göre planlanır ve dijital olarak raporlanır.",
+            "content_blocks": [
+                {
+                    "title": "Kapsamlı Bakım İçeriği",
+                    "text": "Motor yağı ve OEM kalitesinde filtre setinin (yağ, hava, polen, yakıt) değişimi; buji ve ateşleme sistemi kontrolü; fren balata/disk ölçümü; tüm sıvı seviyelerinin ve kalitelerinin (fren hidroliği, soğutma sıvısı, direksiyon) test cihazıyla doğrulanması."
+                },
+                {
+                    "title": "Elektronik Tarama & Servis Sıfırlama",
+                    "text": "Marka özel diagnostik cihazlarıyla (ISTA, XENTRY, PIWIS vb. muadili profesyonel sistemler) tam elektronik tarama yapılır, arıza kayıtları raporlanır ve dijital servis geçmişi araca işlenerek bakım hatırlatıcıları sıfırlanır."
+                },
+                {
+                    "title": "OEM Kalitesinde Parça Garantisi",
+                    "text": "Kullandığımız tüm filtreler, yağlar ve sarf malzemeleri üreticinin onayladığı OEM standardındadır. Her bakımda kullanılan parçalar faturanızda kalem kalem belirtilir; işçilik 12 ay / 20.000 km garantilidir."
+                }
+            ],
+            "features": [
+                "Motor yağı + 4'lü filtre seti değişimi",
+                "Marka onaylı yağ spesifikasyonları (LL-04, MB 229.52 vb.)",
+                "Fren, süspansiyon ve lastik kontrolü",
+                "Tam elektronik arıza taraması ve raporlama",
+                "Dijital servis geçmişi güncelleme"
+            ]
+        },
+        {
+            "slug": "agir-bakim",
+            "no": "02",
+            "category": "Bakım",
+            "name": "Ağır Bakım",
+            "short_desc": "Motor, soğutma, yakıt sistemi, süspansiyon ve tam elektronik tarama. 60.000 km kapsamlı revizyon paketi.",
+            "image": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1200&q=80&auto=format&fit=crop",
+            "hero_title": "KAPSAMLI<br>AĞIR BAKIM<br><span class=\"outline\">PAKETİ</span>",
+            "intro": "60.000 km ve üzeri araçlar için tasarlanan ağır bakım paketimiz, standart periyodik bakımın çok ötesine geçer. Motor, şanzıman, soğutma ve yakıt sistemleri bir bütün olarak ele alınır; yıpranmış komponentler tespit edilerek OEM kalitesinde parçalarla yenilenir.",
+            "content_blocks": [
+                {
+                    "title": "Motor & Soğutma Sistemi",
+                    "text": "Triger seti / zincir gerginlik kontrolü, devirdaim pompası, termostat ve tüm hortumların basınç testi. Soğutma sıvısı komple yenilenir; kaçak testi vakum cihazıyla yapılır."
+                },
+                {
+                    "title": "Yakıt & Ateşleme Sistemi",
+                    "text": "Enjektör debi testi ve ultrasonik temizlik, yakıt pompası basınç ölçümü, buji ve bobin setlerinin yenilenmesi. Emme manifoldu ve gaz kelebeği karbon temizliği (walnut blasting opsiyonlu)."
+                },
+                {
+                    "title": "Süspansiyon & Fren Revizyonu",
+                    "text": "Amortisör performans testi, salıncak burçları, rotil ve z-rot kontrolü; fren hidroliği yenileme ve kaliper bakımı. Tüm bulgular fotoğraflı dijital rapor olarak tarafınıza iletilir."
+                }
+            ],
+            "features": [
+                "Triger / zincir seti kontrolü ve değişimi",
+                "Enjektör testi ve ultrasonik temizlik",
+                "Karbon temizliği (walnut blasting)",
+                "Soğutma sistemi komple yenileme",
+                "Fotoğraflı dijital durum raporu"
+            ]
+        },
+        {
+            "slug": "sanziman",
+            "no": "03",
+            "category": "Şanzıman",
+            "name": "Şanzıman Bakım & Onarım",
+            "short_desc": "ZF 6HP/8HP uzman servisi. ATF değişimi, valf gövdesi temizliği, elektronik adaptasyon ve mekanik onarım.",
+            "image": "https://st3.depositphotos.com/6838070/16612/i/450/depositphotos_166128432-stock-photo-modern-automatic-transmission.jpg",
+            "hero_title": "ZF 6HP / 8HP<br><span class=\"outline\">UZMAN</span><br>SERVİSİ",
+            "intro": "BMW, Jaguar ve Land Rover'da yaygın kullanılan ZF 6HP/8HP ile Mercedes 7G/9G-Tronic otomatik şanzımanlar konusunda uzmanlaşmış ekibimiz, basit ATF bakımından komple mekanik revizyona kadar tüm işlemleri kendi bünyemizde gerçekleştirir.",
+            "content_blocks": [
+                {
+                    "title": "Dinamik ATF Değişimi",
+                    "text": "Şanzıman yağı, üreticinin öngördüğü orijinal spesifikasyonda ATF ile dinamik (makineli) yöntemle değiştirilir; karter ve filtre yenilenir, sıcaklık kontrollü seviyeleme yapılır."
+                },
+                {
+                    "title": "Valf Gövdesi & Mekatronik",
+                    "text": "Vites geçiş sertliği ve vuruntu şikâyetlerinde valf gövdesi sökülür, ultrasonik temizlenir; solenoidler test edilir, gerekirse mekatronik ünite revize edilir veya yenilenir."
+                },
+                {
+                    "title": "Elektronik Adaptasyon",
+                    "text": "Tüm işlemler sonrası şanzıman adaptasyon değerleri sıfırlanır ve yol testi ile öğrenme süreci tamamlanır. Debriyaj paketleri ve tork konvertörü revizyonları OEM kalitesinde parçalarla, garanti kapsamında yapılır."
+                }
+            ],
+            "features": [
+                "Makineli (dinamik) ATF değişimi",
+                "Valf gövdesi ultrasonik temizlik",
+                "Mekatronik ünite revizyonu",
+                "Tork konvertörü ve kavrama paketi onarımı",
+                "Adaptasyon sıfırlama + yol testi"
+            ]
+        },
+        {
+            "slug": "on-takim",
+            "no": "04",
+            "category": "Yürüyen Takım",
+            "name": "Ön Takım & Yürüyen Onarım",
+            "short_desc": "Rot balans, amortisör, yay, rotil, aks ve direksiyon sistemi. Lazer ile hassas ön takım ayarı.",
+            "image": "assets/img/uploads/slide-stockphoto.png",
+            "hero_title": "HASSAS<br>YÜRÜYEN TAKIM<br><span class=\"outline\">AYARI</span>",
+            "intro": "Premium araçların sürüş konforu ve yol tutuşu, yürüyen aksamın kusursuz çalışmasına bağlıdır. Direksiyonda titreşim, lastikte düzensiz aşınma veya çekme hissediyorsanız, 3D lazer ölçüm sistemimizle sorunun kaynağını milimetrik hassasiyetle tespit ediyoruz.",
+            "content_blocks": [
+                {
+                    "title": "3D Lazer Rot Balans Ayarı",
+                    "text": "Kamber, kaster ve toe değerleri üretici tolerans tablolarına göre 3D lazer cihazıyla ölçülür ve ayarlanır. Hava süspansiyonlu araçlarda (Land Rover, Mercedes Airmatic) yükseklik kalibrasyonu dahil edilir."
+                },
+                {
+                    "title": "Amortisör & Yay Sistemleri",
+                    "text": "Konvansiyonel, adaptif (EDC, ADS) ve hava süspansiyon sistemlerinde amortisör testi, körük değişimi ve kompresör onarımı. OEM kalitesinde Bilstein, Sachs ve Arnott muadili parçalar kullanılır."
+                },
+                {
+                    "title": "Rotil, Burç & Aks Onarımı",
+                    "text": "Salıncak takımları, rotiller, z-rotlar, aks kafaları ve direksiyon kutusu onarımları. Değişim sonrası tork değerleri üretici şemasına göre uygulanır ve yol testi yapılır."
+                }
+            ],
+            "features": [
+                "3D lazer ön düzen ayarı",
+                "Hava süspansiyon onarımı (Airmatic / EAS)",
+                "Adaptif amortisör (EDC/ADS) servisi",
+                "Salıncak, rotil ve burç yenileme",
+                "Yol testi ve tork kontrol raporu"
+            ]
+        },
+        {
+            "slug": "motor",
+            "no": "05",
+            "category": "Motor",
+            "name": "Motor Revizyonu",
+            "short_desc": "Silindir honu, krank bilya, supap ve conta seti. Motorunuzu fabrika gücüne kavuşturan komple revizyon.",
+            "image": "https://st4.depositphotos.com/6913380/24136/i/450/depositphotos_241362030-stock-photo-removal-repair-turbodiesel-engine-service.jpg",
+            "hero_title": "MOTOR<br><span class=\"outline\">KOMPLETİ</span><br>YENİLİYORUZ",
+            "intro": "Yağ eksiltme, güç kaybı veya kompresyon düşüklüğü yaşayan motorlar için sıfır motor maliyetinin çok altında, fabrika toleranslarına dönüş sağlayan komple revizyon hizmeti sunuyoruz. Tüm işlemler kendi motor atölyemizde, ölçüm raporları eşliğinde yapılır.",
+            "content_blocks": [
+                {
+                    "title": "Sökme, Ölçüm & Teşhis",
+                    "text": "Motor komple sökülür; silindir çapları, krank muylu ölçüleri ve supap boşlukları mikrometrik olarak ölçülür. Bulgular fotoğraflı rapor halinde onayınıza sunulur — sürpriz maliyet yoktur."
+                },
+                {
+                    "title": "İşleme & Parça Yenileme",
+                    "text": "Silindir honlama / taşlama, krank taşlama, subap ve gayd revizyonu, piston-segman setleri, krank ve kol yatakları ile komple conta setinin OEM kalitesinde yenilenmesi."
+                },
+                {
+                    "title": "Montaj, Rodaj & Garanti",
+                    "text": "Montaj üretici tork ve açı değerlerine göre yapılır; yağ pompası ve zincir setleri yenilenir. Kontrollü rodaj prosedürü uygulanır ve motor revizyonu işçilik garantisi kapsamındadır."
+                }
+            ],
+            "features": [
+                "Mikrometrik ölçüm ve fotoğraflı rapor",
+                "Silindir honlama ve krank taşlama",
+                "Piston, segman ve yatak setleri (OEM)",
+                "Komple conta ve keçe yenileme",
+                "Kontrollü rodaj + garanti"
+            ]
+        },
+        {
+            "slug": "turbo",
+            "no": "06",
+            "category": "Turbo",
+            "name": "Turbo Bakım & Revizyonu",
+            "short_desc": "Turbo şarj temizliği, rulman değişimi, wastegate ayarı ve geometrik revizyon. Tüm işlemlerde garanti.",
+            "image": "https://media.istockphoto.com/id/615424724/photo/turbo-charger-on-car-engine.jpg?s=612x612&w=0&k=20&c=34rlkA4dkc55rjELZ0hmfIL9UcKyzr8-jpby8CTrAXg=",
+            "hero_title": "TURBO<br><span class=\"outline\">REVİZYON</span><br>MERKEZİ",
+            "intro": "Güç kaybı, yağ yakma, ıslık sesi veya limp mode şikâyetlerinin en yaygın kaynağı turbo sistemidir. Balans cihazlı turbo atölyemizde Garrett, BorgWarner ve IHI turbolar için sökümden balansa kadar tüm revizyon süreci kendi bünyemizde tamamlanır.",
+            "content_blocks": [
+                {
+                    "title": "Teşhis & Basınç Testi",
+                    "text": "Boost basıncı canlı veri ile ölçülür; intercooler ve hortum hatlarında duman testi ile kaçak aranır. Turbo eksenel/radyal boşluk kontrolü yapılarak revizyon ihtiyacı netleştirilir."
+                },
+                {
+                    "title": "Revizyon & Balans",
+                    "text": "Kartuş (CHRA) komple yenilenir veya rulman, keçe ve segmanlar değiştirilir; şaft balansı VSR balans cihazında fabrika toleransına getirilir. Değişken geometri (VNT) mekanizması temizlenir ve akış testinden geçirilir."
+                },
+                {
+                    "title": "Wastegate & Aktüatör Kalibrasyonu",
+                    "text": "Elektronik ve vakumlu aktüatörler test edilir, wastegate ayarı yapılır ve araç üzerinde adaptasyon tamamlanır. Tüm turbo revizyonları işçilik garantisi kapsamındadır."
+                }
+            ],
+            "features": [
+                "VSR balans cihazında şaft balansı",
+                "CHRA kartuş yenileme",
+                "VNT geometri temizliği ve akış testi",
+                "Elektronik aktüatör kalibrasyonu",
+                "Boost kaçak (duman) testi"
+            ]
+        }
+    ],
+    "prices": {
+        "note": "* Gösterilen fiyatlar OEM kalitesinde parça ve standart işçilik içermektedir.\n* Kesin fiyat araç modeli, yılı ve durumuna göre değişiklik gösterebilir. KDV dahildir.\n* Diğer paketler için lütfen bizi arayın veya randevu alın.",
+        "tabs": [
+            {
+                "brand": "bmw",
+                "label": "BMW",
+                "title": "BMW BAKIM<br>FİYATLARI",
+                "intro": "Fiyatlar OEM kalitesinde parça ve işçilik dahildir. Kesin fiyat için ücretsiz ön muayene yapıyoruz.",
+                "columns": [
+                    "1/2/3 Serisi · X1/X2",
+                    "5 Serisi · X3/X4",
+                    "7 Serisi · X5/X6"
+                ],
+                "rows": [
+                    {
+                        "name": "Temel Bakım Paketi",
+                        "prices": [
+                            "7.400 — 13.200 TL",
+                            "8.200 — 13.500 TL",
+                            "9.800 — 15.500 TL"
+                        ],
+                        "period": "15.000 km / 1 yıl"
+                    },
+                    {
+                        "name": "Ara Bakım Paketi",
+                        "prices": [
+                            "4.300 — 8.600 TL",
+                            "5.400 — 10.200 TL",
+                            "7.200 — 13.800 TL"
+                        ],
+                        "period": "30.000 km / 2 yıl"
+                    },
+                    {
+                        "name": "Kapsamlı Bakım Paketi",
+                        "prices": [
+                            "6.800 — 12.500 TL",
+                            "8.500 — 15.500 TL",
+                            "11.500 — 21.000 TL"
+                        ],
+                        "period": "60.000 km / 4 yıl"
+                    },
+                    {
+                        "name": "ZF 6HP/8HP Şanzıman",
+                        "prices": [
+                            "7.500 — 12.000 TL",
+                            "8.500 — 13.500 TL",
+                            "9.500 — 15.500 TL"
+                        ],
+                        "period": "80.000 km"
+                    },
+                    {
+                        "name": "Fren Hidroliği Yenileme",
+                        "prices": [
+                            "800 — 1.400 TL",
+                            "900 — 1.600 TL",
+                            "1.100 — 1.800 TL"
+                        ],
+                        "period": "2 yıl"
+                    },
+                    {
+                        "name": "Soğutma Sıvısı Yenileme",
+                        "prices": [
+                            "1.400 — 2.300 TL",
+                            "1.600 — 2.600 TL",
+                            "1.900 — 2.900 TL"
+                        ],
+                        "period": "5 yıl"
+                    }
+                ]
+            },
+            {
+                "brand": "mercedes",
+                "label": "Mercedes",
+                "title": "MERCEDES BAKIM<br>FİYATLARI",
+                "intro": "A/B/C sınıfından S sınıfına kadar tüm Mercedes-Benz modelleri için şeffaf paket fiyatları.",
+                "columns": [
+                    "A/B/CLA · C Sınıfı",
+                    "E Sınıfı · GLC/GLE",
+                    "S Sınıfı · GLS/AMG"
+                ],
+                "rows": [
+                    {
+                        "name": "Temel Bakım Paketi (Servis A)",
+                        "prices": [
+                            "7.800 — 13.500 TL",
+                            "8.900 — 14.800 TL",
+                            "11.500 — 18.500 TL"
+                        ],
+                        "period": "15.000 km / 1 yıl"
+                    },
+                    {
+                        "name": "Kapsamlı Bakım (Servis B)",
+                        "prices": [
+                            "9.500 — 15.800 TL",
+                            "11.200 — 18.500 TL",
+                            "14.500 — 24.000 TL"
+                        ],
+                        "period": "30.000 km / 2 yıl"
+                    },
+                    {
+                        "name": "7G/9G-Tronic Şanzıman Bakımı",
+                        "prices": [
+                            "8.200 — 12.800 TL",
+                            "9.200 — 14.500 TL",
+                            "10.500 — 16.800 TL"
+                        ],
+                        "period": "80.000 km"
+                    },
+                    {
+                        "name": "Fren Hidroliği Yenileme",
+                        "prices": [
+                            "850 — 1.500 TL",
+                            "950 — 1.700 TL",
+                            "1.200 — 1.900 TL"
+                        ],
+                        "period": "2 yıl"
+                    },
+                    {
+                        "name": "Soğutma Sıvısı Yenileme",
+                        "prices": [
+                            "1.500 — 2.400 TL",
+                            "1.700 — 2.700 TL",
+                            "2.000 — 3.100 TL"
+                        ],
+                        "period": "5 yıl"
+                    }
+                ]
+            },
+            {
+                "brand": "porsche",
+                "label": "Porsche",
+                "title": "PORSCHE BAKIM<br>FİYATLARI",
+                "intro": "Cayenne, Macan, Panamera ve 911 için uzman bakım paketleri.",
+                "columns": [
+                    "Macan",
+                    "Cayenne · Panamera",
+                    "911 · Boxster/Cayman"
+                ],
+                "rows": [
+                    {
+                        "name": "Ara Bakım Paketi",
+                        "prices": [
+                            "9.500 — 14.500 TL",
+                            "11.500 — 17.500 TL",
+                            "13.500 — 21.000 TL"
+                        ],
+                        "period": "15.000 km / 1 yıl"
+                    },
+                    {
+                        "name": "Kapsamlı Bakım Paketi",
+                        "prices": [
+                            "14.500 — 22.500 TL",
+                            "17.500 — 27.500 TL",
+                            "21.000 — 34.000 TL"
+                        ],
+                        "period": "60.000 km / 4 yıl"
+                    },
+                    {
+                        "name": "PDK Şanzıman Bakımı",
+                        "prices": [
+                            "12.500 — 18.500 TL",
+                            "14.500 — 21.500 TL",
+                            "16.500 — 24.500 TL"
+                        ],
+                        "period": "90.000 km"
+                    },
+                    {
+                        "name": "Fren Hidroliği Yenileme",
+                        "prices": [
+                            "1.200 — 1.900 TL",
+                            "1.400 — 2.200 TL",
+                            "1.700 — 2.600 TL"
+                        ],
+                        "period": "2 yıl"
+                    }
+                ]
+            },
+            {
+                "brand": "jaguar",
+                "label": "Jaguar",
+                "title": "JAGUAR BAKIM<br>FİYATLARI",
+                "intro": "XE, XF, F-Pace ve E-Pace modelleri için OEM kalitesinde bakım paketleri.",
+                "columns": [
+                    "XE · E-Pace",
+                    "XF · F-Pace",
+                    "XJ · F-Type"
+                ],
+                "rows": [
+                    {
+                        "name": "Temel Bakım Paketi",
+                        "prices": [
+                            "7.900 — 12.800 TL",
+                            "8.900 — 14.500 TL",
+                            "10.500 — 17.500 TL"
+                        ],
+                        "period": "15.000 km / 1 yıl"
+                    },
+                    {
+                        "name": "Kapsamlı Bakım Paketi",
+                        "prices": [
+                            "11.500 — 17.500 TL",
+                            "13.500 — 20.500 TL",
+                            "16.500 — 25.500 TL"
+                        ],
+                        "period": "60.000 km / 4 yıl"
+                    },
+                    {
+                        "name": "ZF 8HP Şanzıman Bakımı",
+                        "prices": [
+                            "8.500 — 12.500 TL",
+                            "9.200 — 13.800 TL",
+                            "10.500 — 15.500 TL"
+                        ],
+                        "period": "80.000 km"
+                    },
+                    {
+                        "name": "Fren Hidroliği Yenileme",
+                        "prices": [
+                            "900 — 1.500 TL",
+                            "1.000 — 1.700 TL",
+                            "1.200 — 1.900 TL"
+                        ],
+                        "period": "2 yıl"
+                    }
+                ]
+            },
+            {
+                "brand": "mini",
+                "label": "Mini",
+                "title": "MINI COOPER BAKIM<br>FİYATLARI",
+                "intro": "Cooper, Cooper S, JCW ve Countryman için bakım paketleri.",
+                "columns": [
+                    "One · Cooper",
+                    "Cooper S · Clubman",
+                    "JCW · Countryman"
+                ],
+                "rows": [
+                    {
+                        "name": "Temel Bakım Paketi",
+                        "prices": [
+                            "5.900 — 9.800 TL",
+                            "6.800 — 11.200 TL",
+                            "7.900 — 12.800 TL"
+                        ],
+                        "period": "15.000 km / 1 yıl"
+                    },
+                    {
+                        "name": "Kapsamlı Bakım Paketi",
+                        "prices": [
+                            "8.900 — 13.500 TL",
+                            "10.200 — 15.800 TL",
+                            "11.800 — 18.500 TL"
+                        ],
+                        "period": "60.000 km / 4 yıl"
+                    },
+                    {
+                        "name": "Otomatik Şanzıman Bakımı",
+                        "prices": [
+                            "6.500 — 9.800 TL",
+                            "7.200 — 10.800 TL",
+                            "7.900 — 11.800 TL"
+                        ],
+                        "period": "80.000 km"
+                    },
+                    {
+                        "name": "Fren Hidroliği Yenileme",
+                        "prices": [
+                            "700 — 1.200 TL",
+                            "800 — 1.400 TL",
+                            "900 — 1.500 TL"
+                        ],
+                        "period": "2 yıl"
+                    }
+                ]
+            },
+            {
+                "brand": "land-rover",
+                "label": "Land Rover",
+                "title": "LAND ROVER BAKIM<br>FİYATLARI",
+                "intro": "Evoque'tan Range Rover'a tüm modeller için uzman bakım paketleri.",
+                "columns": [
+                    "Evoque · Discovery Sport",
+                    "Velar · Discovery",
+                    "Range Rover · Sport"
+                ],
+                "rows": [
+                    {
+                        "name": "Temel Bakım Paketi",
+                        "prices": [
+                            "8.500 — 13.800 TL",
+                            "9.800 — 15.800 TL",
+                            "12.500 — 19.500 TL"
+                        ],
+                        "period": "15.000 km / 1 yıl"
+                    },
+                    {
+                        "name": "Kapsamlı Bakım Paketi",
+                        "prices": [
+                            "12.500 — 19.500 TL",
+                            "14.800 — 22.500 TL",
+                            "18.500 — 28.500 TL"
+                        ],
+                        "period": "60.000 km / 4 yıl"
+                    },
+                    {
+                        "name": "ZF 8HP Şanzıman Bakımı",
+                        "prices": [
+                            "8.800 — 13.200 TL",
+                            "9.800 — 14.800 TL",
+                            "11.200 — 16.800 TL"
+                        ],
+                        "period": "80.000 km"
+                    },
+                    {
+                        "name": "Hava Süspansiyon Kontrolü",
+                        "prices": [
+                            "1.500 — 2.800 TL",
+                            "1.800 — 3.200 TL",
+                            "2.200 — 3.800 TL"
+                        ],
+                        "period": "Yıllık"
+                    }
+                ]
+            }
+        ]
+    }
+}

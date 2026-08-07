@@ -1,0 +1,32 @@
+ICON GARAJ — KURULUM NOTLARI
+============================
+
+1) Tüm dosyaları sunucudaki site kök dizinine yükleyin.
+2) Yazma izni verilmesi gereken yerler:
+     data/db.json            -> 664
+     assets/img/uploads/     -> 775  (logo yüklemesi için)
+3) Yönetim paneli: /admin.php
+     Varsayılan şifre: icon2024!
+     ** config.php içindeki ICON_ADMIN_PASSWORD değerini mutlaka değiştirin. **
+4) Site alt dizinde çalışacaksa config.php içindeki ICON_BASE_URL'i ayarlayın
+   (örn: define('ICON_BASE_URL', '/icongaraj');)
+
+SAYFALAR
+  index.php                          Ana sayfa
+  hizmet-detay.php?slug=...          Hizmet sayfaları (6 adet)
+  marka-detay.php?slug=...           Marka sayfaları (6 adet)
+  fiyatlar.php                       Fiyat listesi + SSS
+  hakkimizda.php                     Hakkımızda
+  iletisim.php                       İletişim + harita
+  admin.php                          Yönetim paneli
+
+LOGO
+  Panel > Site Ayarları > Site Logosu bölümünden yükleyin.
+  Önerilen ölçü 39:11 oranında, örn. 390x110 px (SVG tercih edilir).
+  Logo yüklendiğinde header ve footer otomatik olarak görsele geçer.
+
+RANDEVU POPUP
+  Tüm "Randevu Al" butonları popup açar. Saat aralığı Panel > Site Ayarları'ndaki
+  "Randevu Başlangıç/Bitiş Saati" alanlarından üretilir (30 dk aralıklarla).
+  WhatsApp butonu, Site Ayarları'ndaki WhatsApp numarasına hazır mesaj gönderir.
+  Pazar günleri takvimde otomatik olarak kapalıdır.
